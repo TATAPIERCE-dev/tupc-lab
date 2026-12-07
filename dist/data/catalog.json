@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:36:58.476882+00:00",
+  "generatedAt": "2026-12-07T08:22:01.621090+00:00",
   "currency": "CLP",
   "categories": [
     {
@@ -52,12 +52,8 @@
         "socket": "AM4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 74500
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 74500
@@ -412,6 +408,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 74500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 74500
         }
       ]
@@ -432,12 +432,8 @@
         "socket": "AM4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 125900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 125900
@@ -793,6 +789,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 113500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 113500
         }
       ]
     },
@@ -812,7 +812,7 @@
         "socket": "AM4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-13T19:46:23.369635+00:00",
@@ -933,6 +933,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 115900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 115900
         }
       ]
     },
@@ -952,7 +956,7 @@
         "socket": "1200"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-12-04T07:59:02.548509+00:00",
@@ -972,6 +976,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 120900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 120900
         }
       ]
@@ -993,7 +1001,7 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-17T19:07:47.650874+00:00",
@@ -1349,6 +1357,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 59900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 59900
         }
       ]
@@ -1370,12 +1382,8 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 84900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 84900
@@ -1730,6 +1738,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 84900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 84900
         }
       ]
@@ -1751,7 +1763,7 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-17T19:07:47.650874+00:00",
@@ -2107,6 +2119,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 88900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 88900
         }
       ]
@@ -2128,7 +2144,7 @@
         "memory": "DDR5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
@@ -2480,6 +2496,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 90900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 90900
         }
       ]
@@ -2500,12 +2520,8 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 42900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 42900
@@ -2860,6 +2876,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 42900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 42900
         }
       ]
@@ -2880,12 +2900,8 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 42900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 42900
@@ -3240,6 +3256,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 42900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 42900
         }
       ]
@@ -3260,12 +3280,8 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 45900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 45900
@@ -3620,6 +3636,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 45900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 45900
         }
       ]
@@ -3640,7 +3660,7 @@
         "memory": "DDR4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-11T19:39:37.206362+00:00",
@@ -3772,6 +3792,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 46900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 46900
         }
       ]
@@ -3790,12 +3814,8 @@
       "description": "TEAMGROUP CX2 SSD 256GBUn artículo imprescindible para los principiantes que quieran reemplazar su disco duro mecánico tradicional Tecnología avanzada de almacenamiento en caché SLC Resistente a impactos y caídas para un uso seguro La función del código de corrección de errores (del inglés ECC, Error Correction Code) mejora la eficacia",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 56900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 56900
@@ -4150,6 +4170,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 56900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 56900
         }
       ]
@@ -4168,12 +4192,8 @@
       "description": "SSD Macrovip Premium 512GB 2.5″ SATA 3 – MV512GB La unidad SSD Macrovip Premium de 2,5″ garantiza un rendimiento rápido y fiable para su ordenador. Con velocidades de lectura de hasta 520 Mb/s y de escritura de hasta 450 Mb/s, disfrutarás de un arranque instantáneo, una carga rápida de aplicaciones y una veloz transferencia de datos.",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 85900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 85900
@@ -4528,6 +4548,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 85900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 85900
         }
       ]
@@ -4546,12 +4570,8 @@
       "description": "TEAMGROUP CX2 SSD 512GBUn artículo imprescindible para los principiantes que quieran reemplazar su disco duro mecánico tradicional Tecnología avanzada de almacenamiento en caché SLC Resistente a impactos y caídas para un uso seguro La función del código de corrección de errores (del inglés ECC, Error Correction Code) mejora la eficacia",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 99900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 99900
@@ -4906,6 +4926,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 99900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 99900
         }
       ]
@@ -4924,12 +4948,8 @@
       "description": "ADATA SU650 480GBSi está buscando reemplazar ese disco duro suyo con un SSD, no busque más que el ADATA SU650. El SSD ofrece un valor increíble y un gran rendimiento. También viene con excelentes características como la tecnología LDPC ECC.",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 99900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 99900
@@ -5285,6 +5305,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 99900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 99900
         }
       ]
     },
@@ -5292,7 +5316,7 @@
       "id": "505524d4fb44a9c7",
       "name": "T.V. MSI GEFORCE RTX 3050 LP 6G OC",
       "category": "gpu",
-      "price": 319900,
+      "price": 329900,
       "currency": "CLP",
       "store": "Alltec",
       "url": "https://www.alltec.cl/nvidia/2477-tv-msi-geforce-rtx-3050-lp-6g-oc.html",
@@ -5302,12 +5326,8 @@
       "description": "MSI RTX 3050 LP 6G OC LOW PROFILE (PERFIL BAJO) GeForce RTX™ 3050 LP 6G OCLa GeForce RTX™ 3050 de 6 GB está diseñada con la arquitectura NVIDIA Ampere, que incluye núcleos de trazado de rayos dedicados, núcleos de tensor de IA y memoria G6 de alta velocidad. Pásate a GeForce RTX. Reloj Boost / Velocidad de memoria1492 MHz / 14 Gbps 6GB GDDR6...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 289900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 289900
@@ -5663,6 +5683,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 319900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 329900
         }
       ]
     },
@@ -5670,7 +5694,7 @@
       "id": "dd0787b0c3dc5535",
       "name": "T.V. ASUS DUAL GEFORCE RTX 3050 OC EDITION 6GB GDDR6",
       "category": "gpu",
-      "price": 329900,
+      "price": 359900,
       "currency": "CLP",
       "store": "Alltec",
       "url": "https://www.alltec.cl/nvidia/2246-tv-asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6.html",
@@ -5680,12 +5704,8 @@
       "description": "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 con dos potentes ventiladores Rendimiento de juegos AAA y trazado de rayosMultiprocesadores de transmisión NVIDIA Ampere: el nuevo Ampere SM ofrece el doble de rendimiento del FP32 y una eficiencia energética mejorada. Núcleos RT de 2.ª generación: experimente el doble de rendimiento que los núcleos...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 279900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 279900
@@ -6041,6 +6061,32 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 329900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 359900
+        }
+      ]
+    },
+    {
+      "id": "29ccb3e1a80e5086",
+      "name": "T.V. ASUS DUAL RADEON™ RX 7600 EVO OC EDITION 8GB GDDR6",
+      "category": "gpu",
+      "price": 419900,
+      "currency": "CLP",
+      "store": "Alltec",
+      "url": "https://www.alltec.cl/amd/2492-tv-asus-dual-radeon-rx-7600-evo-oc-edition-8gb-gddr6.html",
+      "image": "https://www.alltec.cl/12854-home_default/tv-asus-dual-radeon-rx-7600-evo-oc-edition-8gb-gddr6.jpg",
+      "inStock": true,
+      "previousRetailPrice": 449900,
+      "description": "ASUS Dual Radeon™ RX 7600 EVO Edición OC de 8GB GDDR6 está optimizada por dentro y por fuera para brindar temperaturas más bajas y mayor durabilidad.Modo OC: hasta 2715 MHz (Boost Clock) / hasta 2300 MHz (Game Clock) Diseño de ventilador Axial-tech: con un cubo más pequeño para incrementar el flujo de aire a través del conjunto de refrigeración...",
+      "specs": {},
+      "sourceType": "HTML / microdatos",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
+      "history": [
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 419900
         }
       ]
     },
@@ -6058,7 +6104,7 @@
       "description": "XFX Speedster SWFT 210 AMD Radeon™ RX 6650 XT Core con 8GB GDDR6, AMD RDNA™ 2 RENDIMIENTO PARA GOBERNAR TU JUEGO Presentamos las tarjetas gráficas AMD Radeon™ RX 6650 XT, que cuentan con la innovadora arquitectura AMD RDNA™ 2. Diseñada para ofrecer una increíble experiencia de juego de 1080p, AMD Radeon™ RX 6650 XT impulsa la próxima generación de...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-28T07:55:11.817334+00:00",
@@ -6095,36 +6141,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 439900
-        }
-      ]
-    },
-    {
-      "id": "4cd2b7b2e2405e4d",
-      "name": "T.V. AMD RADEON PRO W6600 8GB GDDR6 (100-506208)",
-      "category": "gpu",
-      "price": 699900,
-      "currency": "CLP",
-      "store": "Alltec",
-      "url": "https://www.alltec.cl/amd/2441-tv-amd-radeon-pro-w6600-8gb-gddr6-100-506208.html",
-      "image": "https://www.alltec.cl/12615-home_default/tv-amd-radeon-pro-w6600-8gb-gddr6-100-506208.jpg",
-      "inStock": true,
-      "previousRetailPrice": null,
-      "description": "AMD Radeon™ PRO W6600 La tarjeta gráfica AMD Radeon™ PRO W6600, impulsada por la galardonada arquitectura AMD RDNA™ 2, cuenta con 8 GB de memoria GDDR6 dedicada, trazado de rayos por hardware, 32 MB de la nueva caché AMD Infinity y es compatible con pantallas UHD HDR 4 veces más exigentes, con colores más realistas. La gama completa de GPU AMD Radeon PRO...",
-      "specs": {},
-      "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
-      "history": [
-        {
-          "date": "2026-12-05T20:34:49.437872+00:00",
-          "price": 699900
         },
         {
-          "date": "2026-12-06T07:41:06.333548+00:00",
-          "price": 699900
-        },
-        {
-          "date": "2026-12-06T20:36:58.476882+00:00",
-          "price": 699900
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 439900
         }
       ]
     },
@@ -6142,12 +6162,8 @@
       "description": "Fuente de Poder CLIO GS-650W WHITE 80 Plus White CARACTERÍSTICAS:Certificación: 80 Plus White. Eficiencia Energética: 80% al 20% de carga, 85% al 50% de carga y 80% al 100% de carga. Compatibilidad: ATX 12V v2.3, EPS 12V v2.91 y SSI EPS 12V 2.92. Entrada de Voltaje: 240V con Corrección de Factor de Potencia Activa (APFC). Rail +12V: Rail único....",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 45900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 45900
@@ -6502,6 +6518,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 45900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 45900
         }
       ]
@@ -6520,12 +6540,8 @@
       "description": "Spectrum 700W  (NRP-MC751, 230V, 230V, ventilador RGB de 120 mm, 80+ White)80% de eficiencia en cualquier carga del sistema. Capaz de trabajar en un entorno de 220 V a 240 V. La capacidad de corriente mejorada de + 12V amplía las posibilidades de utilización. Reducir la pérdida de línea y la distorsión de potencia. Proporciona un excelente enfriamiento...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 59900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 59900
@@ -6880,6 +6896,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 59900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 59900
         }
       ]
@@ -6898,12 +6918,8 @@
       "description": "AZZA 650W BRONZEIntel ATX12V Certificado 80PLUS® Bronze Componentes de alta calidad Entrada de CA universal de 100V-240V / 200V-240V Ventilador de 120 mm: funcionamiento silencioso en una amplia gama de cargas Los cables planos duraderos le brindan espacios limpios y ordenados Protección: UVP, OVP, OPP, OCP, SCP Seguridad: FCC, CE, TUV, RoHS, RCM",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 62900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 62900
@@ -7258,6 +7274,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 62900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 62900
         }
       ]
@@ -7276,7 +7296,7 @@
       "description": "XIGMATEK THOR T750M V2 750WEN45332(Full Range,DF APFC,BK Flat Full Modular Cable,80+ Bronze,140mm Fan,Chile Power Cord,Color Box)",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-24T22:30:26.690744+00:00",
@@ -7328,6 +7348,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 95900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 95900
         }
       ]
@@ -7346,7 +7370,7 @@
       "description": "KIT TORNILLOS GABINETE PC KIT TORNILLOS PC PARA GABINETE 30 PCS APROX.",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-19T07:30:57.663733+00:00",
@@ -7430,6 +7454,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 3900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 3900
         }
       ]
@@ -7448,12 +7476,8 @@
       "description": "Gabinete CLIO M3 TG Micro ATX Mid-Tower con Vidrio Templado DISEÑO Y ESTÉTICA:Panel Lateral: Vidrio templado de alta calidad, diseñado para resaltar la configuración interna y los efectos de iluminación. Dimensiones del Gabinete: 420 x 247 x 452 mm (Estructura robusta y espaciosa para su categoría). Peso Neto: 5.7 kgs (Construcción sólida para...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 26900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 26900
@@ -7808,6 +7832,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 26900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 26900
         }
       ]
@@ -7826,12 +7854,8 @@
       "description": "GameMax EDGE (MATX) BLACK Mini Tower Caja Compacta para PCDiseño compacto - Compatible con placas base Micro ATX y Mini ITX. Refrigeración eficiente - Ventilador RGB de 120mm y panel de malla frontal para óptimo flujo de aire. Visibilidad clara - Panel lateral de vidrio templado para ver los componentes internos. Alta compatibilidad - Acomoda GPUs...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 33900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 33900
@@ -8186,6 +8210,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 33900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 33900
         }
       ]
@@ -8204,7 +8232,7 @@
       "description": "GAMEMAX INFINITY MINI WH (MATX) (WHITE) (SIN FAN) Con soporte para 7 ventiladores (no incluidos), mini gabinete para PC gaming con 2 paneles de vidrio templado.La caja para juegos Infinity Mini está equipada con 2 paneles de vidrio templado de 3 mm de espesor, que permiten ver claramente la iluminación RGB y los componentes internos, creando una...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
@@ -8560,6 +8588,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 41900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 41900
         }
       ]
@@ -8578,12 +8610,8 @@
       "description": "Thermaltake UX100 ARGB LIGHTING (CPU Intel y AMD) Disipador para CPU Thermaltake UX100 ARGB Lighting (Socket Intel y AMD) cuenta con 9 aspas de flujo de aire hasta 38,82 CFM, cojinete hidráulico y 16,8 millones de colores de 15 LEDs ARGB.",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 20900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 20900
@@ -8938,6 +8966,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 20900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 20900
         }
       ]
@@ -8956,12 +8988,8 @@
       "description": "ALSEYE MAX M90-B (BLACK)Refrigeración de torres gemelas Cubierta superior ARGB Cuatro Heatpipes de tacto directo Admite múltiples plataformas (AMD/INTEL)",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 30900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 30900
@@ -9316,6 +9344,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 30900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 30900
         }
       ]
@@ -9334,12 +9366,8 @@
       "description": "ALSEYE MAX M90-W (WHITE)Refrigeración de torres gemelas Cubierta superior ARGB Cuatro Heatpipes de tacto directo Admite múltiples plataformas (AMD/INTEL)",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 30900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 30900
@@ -9694,6 +9722,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 30900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 30900
         }
       ]
@@ -9712,12 +9744,8 @@
       "description": "XIGMATEK AIR KILLER S ARCTIC EN47932Soporte de CPU: Procesadores Intel®: LGA 20xx/1700/1200/115x - Procesadores AMD®: AM5/AM4/AM3 Dimensiones del producto: 128 x 76 x 160 mm (largo x ancho x alto) Dimensiones del disipador de calor: 128 x 50 x 155 mm (largo x ancho x alto) Material del disipador de calor: 4 tubos de calor/aletas de aluminio Dimensiones...",
       "specs": {},
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
-        {
-          "date": "2026-10-17T19:07:47.650874+00:00",
-          "price": 33900
-        },
         {
           "date": "2026-10-17T19:11:36.381185+00:00",
           "price": 33900
@@ -10073,6 +10101,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 33900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 33900
         }
       ]
     },
@@ -10090,7 +10122,7 @@
       "description": "Gabinete HYTE Y60 negro, mid tower ATX de doble cámara con vidrio panorámico de 3 piezas y riser PCIe 4.0 incluido. Vidrio panorámico de 3 piezas sin pilar Riser PCIe 4.0 para GPU vertical incluido 3 ventiladores de 120 mm incluidos",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -10250,6 +10282,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 225990
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 225990
         }
       ]
@@ -10268,7 +10304,7 @@
       "description": "Gabinete Corsair Crystal Series 680X RGB blanco, ATX de doble cámara con vidrio templado y 3 ventiladores RGB incluidos. Doble cámara con gran flujo de aire Radiadores de hasta 360 mm Placas hasta E-ATX",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -10428,6 +10464,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 249990
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 249990
         }
       ]
@@ -10446,7 +10486,7 @@
       "description": "Gabinete HYTE Y60 Snow White totalmente blanco, mid tower ATX de doble cámara con vidrio panorámico y riser PCIe 4.0. Vidrio panorámico de 3 piezas sin pilar Riser PCIe 4.0 para GPU vertical incluido 3 ventiladores de 120 mm incluidos",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -10607,6 +10647,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 256990
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 256990
         }
       ]
     },
@@ -10624,7 +10668,7 @@
       "description": "Gabinete HYTE Y70 Taro Milk, mid tower ATX de doble cámara con riser PCIe 4.0 incluido para montar la tarjeta gráfica en vertical. Hasta 10 ventiladores y radiadores de 360 mm en techo, lateral y base GPU vertical de hasta 4 ranuras y hasta 422 mm de largo USB-C 3.2 Gen 2 frontal. No incluye pantalla LCD",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-12-05T20:34:49.437872+00:00",
@@ -10636,6 +10680,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 256990
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 256990
         }
       ]
@@ -10674,7 +10722,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -11018,6 +11066,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 299900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 299900
         }
       ]
@@ -11038,7 +11090,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -11382,6 +11434,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 233500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 233500
         }
       ]
@@ -11402,7 +11458,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -11746,6 +11802,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 245900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 245900
         }
       ]
@@ -11766,7 +11826,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -12110,6 +12170,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 159900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 159900
         }
       ]
@@ -12130,7 +12194,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -12474,6 +12538,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 196000
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 196000
         }
       ]
@@ -12494,7 +12562,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -12838,6 +12906,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 169900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 169900
         }
       ]
@@ -12858,7 +12930,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -13202,6 +13274,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 259900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 259900
         }
       ]
@@ -13222,7 +13298,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -13566,6 +13642,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 275900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 275900
         }
       ]
@@ -13586,7 +13666,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -13930,6 +14010,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 279900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 279900
         }
       ]
@@ -13950,7 +14034,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -14294,6 +14378,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 262500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 262500
         }
       ]
@@ -14314,7 +14402,7 @@
         "socket": "AM5"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -14658,6 +14746,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 385900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 385900
         }
       ]
@@ -14696,7 +14788,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -15040,6 +15132,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 264500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 264500
         }
       ]
@@ -15078,7 +15174,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -15423,6 +15519,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 154900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 154900
         }
       ]
     },
@@ -15430,13 +15530,13 @@
       "id": "319a4deace6bb6c9",
       "name": "M.B. ASUS PRIME B550M-A AC (AM4) DDR4 (RYZEN 5000) (WiFi AC + BT 5.0)",
       "category": "motherboard",
-      "price": 135900,
+      "price": 115900,
       "currency": "CLP",
       "store": "Alltec",
       "url": "https://www.alltec.cl/para-amd/1823-mb-asus-prime-b550m-a-ac-am4-ddr4-ryzen-5000-wifi-ac-bt-50.html",
       "image": "https://www.alltec.cl/11728-home_default/mb-asus-prime-b550m-a-ac-am4-ddr4-ryzen-5000-wifi-ac-bt-50.jpg",
       "inStock": true,
-      "previousRetailPrice": null,
+      "previousRetailPrice": 135900,
       "description": "ASUS PRIME B550M-A AC (WiFi AC + BT 5.0)Tarjeta madre AMD AM4 mATX con PCIe 4.0, dual M.2, WiFi, HDMI, D-Sub, DVI, SATA 6 Gbps, puertos USB 3.2 Gen 2 e iluminación Aura Sync RGBSocket AMD AM4: Listo para procesadores Ryzen™ de escritorio Series 5000, 4000G y 3000. Refrigeración completa: Disipador de VRM, disipador de PCH y Fan Xpert 2+....",
       "specs": {
         "socket": "AM4",
@@ -15451,7 +15551,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -15796,6 +15896,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 135900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 115900
         }
       ]
     },
@@ -15815,7 +15919,7 @@
         "socket": "AM4"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -16159,6 +16263,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 238500
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 238500
         }
       ]
@@ -16197,7 +16305,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -16542,6 +16650,43 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 109000
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 109000
+        }
+      ]
+    },
+    {
+      "id": "ea4f796613171858",
+      "name": "M.B. MSI B550M PRO-VDH WIFI (AM4) 4xDDR4 (RYZEN 5000)",
+      "category": "motherboard",
+      "price": 112500,
+      "currency": "CLP",
+      "store": "Alltec",
+      "url": "https://www.alltec.cl/para-amd/1495-mb-msi-b550m-pro-vdh-wifi-am4-4xddr4-ryzen-5000.html",
+      "image": "https://www.alltec.cl/8377-home_default/mb-msi-b550m-pro-vdh-wifi-am4-4xddr4-ryzen-5000.jpg",
+      "inStock": true,
+      "previousRetailPrice": 136900,
+      "description": "B550M PRO-VDH WIFISoporta procesadores Serie 5000 AMD Ryzen™ Soporta memoria DDR4 hasta 4400(OC) MHz Experiencia ultrarrápida: PCIe 4.0, Lightning Gen4 x4 M.2 con M.2 Shield Frozr Solución térmica premium: con acolchado térmico 7W/mK, acolchado adicional para el choke y M.2 Shield Frozr, ofrece un alto desempeño y un trabajo sin pausa Diseño...",
+      "specs": {
+        "socket": "AM4",
+        "memory": "DDR4"
+      },
+      "sourceType": "HTML / microdatos",
+      "platformSupport": {
+        "cpuIds": [
+          "1a44adc39c38f2cb"
+        ],
+        "source": "https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI/Specification",
+        "reviewedOn": "2026-10-18",
+        "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
+      },
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
+      "history": [
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 112500
         }
       ]
     },
@@ -16579,7 +16724,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -16923,6 +17068,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 181000
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 181000
         }
       ]
@@ -16952,7 +17101,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -17301,6 +17450,10 @@
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
           "price": 298900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
+          "price": 298900
         }
       ]
     },
@@ -17320,7 +17473,7 @@
         "socket": "1851"
       },
       "sourceType": "HTML / microdatos",
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -17664,6 +17817,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 247900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 247900
         }
       ]
@@ -17693,7 +17850,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -18041,6 +18198,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 299900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 299900
         }
       ]
@@ -18070,7 +18231,7 @@
         "reviewedOn": "2026-10-18",
         "note": "Soporte de plataforma contrastado con el fabricante. Confirmar modelo en la lista de CPU, revision y BIOS antes de comprar."
       },
-      "checkedAt": "2026-12-06T20:36:58.476882+00:00",
+      "checkedAt": "2026-12-07T08:22:01.621090+00:00",
       "history": [
         {
           "date": "2026-10-18T15:59:28.088627+00:00",
@@ -18418,6 +18579,10 @@
         },
         {
           "date": "2026-12-06T20:36:58.476882+00:00",
+          "price": 158900
+        },
+        {
+          "date": "2026-12-07T08:22:01.621090+00:00",
           "price": 158900
         }
       ]
