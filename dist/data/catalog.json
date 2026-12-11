@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:54:08.512966+00:00",
+  "generatedAt": "2026-12-11T15:14:15.244561+00:00",
   "currency": "CLP",
   "categories": [
     {
@@ -50,7 +50,7 @@
       "description": "Gabinete HYTE Y60 negro, mid tower ATX de doble cámara con vidrio panorámico de 3 piezas y riser PCIe 4.0 incluido. Vidrio panorámico de 3 piezas sin pilar Riser PCIe 4.0 para GPU vertical incluido 3 ventiladores de 120 mm incluidos",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-10T22:54:08.512966+00:00",
+      "checkedAt": "2026-12-11T15:14:15.244561+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -234,6 +234,10 @@
         },
         {
           "date": "2026-12-10T22:54:08.512966+00:00",
+          "price": 225990
+        },
+        {
+          "date": "2026-12-11T15:14:15.244561+00:00",
           "price": 225990
         }
       ]
@@ -252,7 +256,7 @@
       "description": "Gabinete Corsair Crystal Series 680X RGB blanco, ATX de doble cámara con vidrio templado y 3 ventiladores RGB incluidos. Doble cámara con gran flujo de aire Radiadores de hasta 360 mm Placas hasta E-ATX",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-10T22:54:08.512966+00:00",
+      "checkedAt": "2026-12-11T15:14:15.244561+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -436,6 +440,10 @@
         },
         {
           "date": "2026-12-10T22:54:08.512966+00:00",
+          "price": 249990
+        },
+        {
+          "date": "2026-12-11T15:14:15.244561+00:00",
           "price": 249990
         }
       ]
@@ -454,7 +462,7 @@
       "description": "Gabinete HYTE Y60 Snow White totalmente blanco, mid tower ATX de doble cámara con vidrio panorámico y riser PCIe 4.0. Vidrio panorámico de 3 piezas sin pilar Riser PCIe 4.0 para GPU vertical incluido 3 ventiladores de 120 mm incluidos",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-10T22:54:08.512966+00:00",
+      "checkedAt": "2026-12-11T15:14:15.244561+00:00",
       "history": [
         {
           "date": "2026-11-12T19:59:06.709254+00:00",
@@ -639,6 +647,10 @@
         {
           "date": "2026-12-10T22:54:08.512966+00:00",
           "price": 256990
+        },
+        {
+          "date": "2026-12-11T15:14:15.244561+00:00",
+          "price": 256990
         }
       ]
     },
@@ -656,7 +668,7 @@
       "description": "Gabinete HYTE Y70 Taro Milk, mid tower ATX de doble cámara con riser PCIe 4.0 incluido para montar la tarjeta gráfica en vertical. Hasta 10 ventiladores y radiadores de 360 mm en techo, lateral y base GPU vertical de hasta 4 ranuras y hasta 422 mm de largo USB-C 3.2 Gen 2 frontal. No incluye pantalla LCD",
       "specs": {},
       "sourceType": "API pública WooCommerce",
-      "checkedAt": "2026-12-10T22:54:08.512966+00:00",
+      "checkedAt": "2026-12-11T15:14:15.244561+00:00",
       "history": [
         {
           "date": "2026-12-05T20:34:49.437872+00:00",
@@ -692,6 +704,10 @@
         },
         {
           "date": "2026-12-10T22:54:08.512966+00:00",
+          "price": 256990
+        },
+        {
+          "date": "2026-12-11T15:14:15.244561+00:00",
           "price": 256990
         }
       ]
